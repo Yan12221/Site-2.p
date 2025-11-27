@@ -1,0 +1,113 @@
+/* ---- Общие стили ---- */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f7f8fa;
+  color: #222;
+}
+
+/* Плавное появление */
+.fade-in {
+  opacity: 0;
+  animation: fadeIn 0.8s ease forwards;
+}
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+/* ---- Header ---- */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 32px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.login-btn {
+  background: transparent;
+  border: 1px solid #333;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* ---- Hero ---- */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 32px;
+}
+
+.hero-text {
+  max-width: 480px;
+}
+
+.hero-text h1 {
+  font-size: 42px;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+.hero-text p {
+  font-size: 18px;
+  margin-bottom: 24px;
+}
+
+/* CTA */
+.cta {
+  background: #4a74f5;
+  color: #fff;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.cta:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+}
+
+/* ---- Картинка ---- */
+.hero-image {
+  width: 460px;
+  height: 320px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #8ab4ff, #5e7cff);
+}
+
+/* ---- Адаптив ---- */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: left;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 0 16px;
+  }
+
+  .hero {
+    padding: 24px 0;
+  }
+
+  .hero-image {
+    width: 100%;
+    height: 200px;
+  }
+
+  .hero-text h1 {
+    font-size: 32px;
+  }
+}
